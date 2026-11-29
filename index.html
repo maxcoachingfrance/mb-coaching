@@ -631,6 +631,42 @@
 .appbar-pill{font-family:'Barlow Condensed','Avenir Next Condensed','Arial Narrow',sans-serif;font-weight:900;font-size:.78rem;letter-spacing:.6px;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 10px;border-radius:100px;animation:appbarPill 2s ease-out infinite;}
 .appbar-dot{width:5px;height:5px;border-radius:50%;background:rgba(0,0,0,.35);margin-left:14px;}
 @media (prefers-reduced-motion: reduce){.appbar,.appbar-pill,.appbar-track{animation:none !important;}.appbar{justify-content:center;}.appbar-group + .appbar-group{display:none;}.appbar-item:nth-child(n+2){display:none;}}
+
+/* ===== MÉTHODE CAP ===== */
+.cap{--cap-ink:#fff;--cap-mute:rgba(255,255,255,.66);--cap-line:rgba(255,255,255,.14);color:var(--cap-ink);}
+.cap-head{text-align:center;margin:0 0 14px;}
+.cap-kicker{margin:0;font-family:'Barlow',sans-serif;font-weight:600;font-size:.74rem;letter-spacing:2.2px;text-transform:uppercase;color:var(--cap-mute);}
+.cap-title{margin:4px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:2rem;line-height:1;text-transform:uppercase;letter-spacing:.5px;color:#fff;}
+.cap-title span{letter-spacing:6px;}
+.cap-slogan{margin:8px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.08rem;text-transform:uppercase;letter-spacing:.6px;color:#fff;}
+.cap-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 9% 6px;margin:0 -20px;scroll-padding:0 9%;}
+.cap-track::-webkit-scrollbar{display:none;}
+.cap-card{flex:0 0 82%;min-width:0;scroll-snap-align:center;background:linear-gradient(160deg,#171717,#0b0b0b 70%);border:1px solid var(--cap-line);border-radius:20px;padding:20px 18px 22px;display:flex;flex-direction:column;min-height:372px;position:relative;overflow:hidden;transition:transform .35s ease,opacity .35s ease;opacity:.55;transform:scale(.96);}
+.cap-card.on{opacity:1;transform:scale(1);}
+.cap-card .n{position:absolute;top:16px;right:18px;font-family:'Barlow',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:1.5px;color:var(--cap-mute);}
+.cap-big{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:7.2rem;line-height:.82;color:transparent;-webkit-text-stroke:1.6px #fff;margin:6px 0 10px;}
+.cap-name{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.7rem;line-height:1;text-transform:uppercase;letter-spacing:.6px;}
+.cap-def{margin:6px 0 12px;font-size:.92rem;line-height:1.4;color:var(--cap-mute);}
+.cap-list{list-style:none;margin:auto 0 0;padding:0;border-top:1px solid var(--cap-line);}
+.cap-list li{padding:8px 0 8px 18px;border-bottom:1px solid var(--cap-line);font-size:.9rem;line-height:1.3;position:relative;}
+.cap-list li::before{content:"";position:absolute;left:0;top:50%;width:8px;height:1.5px;background:#fff;}
+.cap-intro{justify-content:center;text-align:center;}
+.cap-letters{display:flex;justify-content:center;align-items:center;gap:10px;margin:4px 0 14px;}
+.cap-letters b{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:5.4rem;line-height:.85;color:#fff;}
+.cap-letters i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.4);}
+.cap-flow{display:flex;justify-content:center;gap:5px;flex-wrap:nowrap;white-space:nowrap;margin:0 0 14px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:.9rem;text-transform:uppercase;letter-spacing:.8px;}
+.cap-flow span{color:var(--cap-mute);}
+.cap-intro p.cap-sub{margin:0 auto;max-width:28ch;font-size:.95rem;line-height:1.45;color:var(--cap-mute);}
+.cap-intro .cap-slogan{font-size:1.25rem;margin:0 0 12px;}
+.cap-dots{display:flex;justify-content:center;gap:8px;margin-top:12px;}
+.cap-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.28);cursor:pointer;transition:width .25s,background .25s;}
+.cap-dots button.on{width:22px;border-radius:8px;background:#fff;}
+.cap-swipe{margin:8px 0 0;text-align:center;font-size:.74rem;color:var(--cap-mute);}
+@media (min-width:640px){.cap-card{flex-basis:300px;}.cap-track{padding:4px 20px 6px;margin:0;}}
+@media (prefers-reduced-motion:reduce){.cap-card{transition:none;}}
+.cap-band{padding-top:30px;padding-bottom:30px;overflow:hidden;}
+.cap-band .cap-title{font-size:2.3rem;}
+.cap-punch{margin:16px 0 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.5px;color:#fff;}
 </style>
 <style>
 /* ===== Sections ajoutées : sobres, dans le style du site ===== */
@@ -867,24 +903,10 @@ section.mx .mx-vs{justify-self:center;align-self:center;width:42px;height:42px;b
 
 </div>
 
-<!-- CE QUE C'EST VRAIMENT -->
-<section class="mx" aria-label="Ce que c’est vraiment">
-  <p class="section-title">Ce n’est pas un abonnement,<br><span class="mx-red">c’est un accompagnement avec obligation de résultat</span></p>
-  <p class="mx-lead">Salle, applications, régimes : les informations ne manquent pas. Ce qui fait la différence, c’est un accompagnement personnalisé et un suivi régulier.</p>
-  <div class="mx-cols">
-    <div class="mx-col"><h3>Seul, à la salle ou avec une appli</h3>
-      <p class="mx-li"><span class="mx-ic x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Un programme standard, identique pour tous</p>
-      <p class="mx-li"><span class="mx-ic x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Une alimentation sans plan précis</p>
-      <p class="mx-li"><span class="mx-ic x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Aucun suivi de vos progrès</p>
-      <p class="mx-li"><span class="mx-ic x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Une motivation difficile à maintenir</p></div>
-    <div class="mx-vs" aria-hidden="true">VS</div>
-    <div class="mx-col best"><span class="mx-badge">Recommandé</span><h3>Avec MB Coaching</h3>
-      <p class="mx-li"><span class="mx-ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Un coach diplômé qui vous suit chaque semaine, à domicile, en salle ou en ligne</p>
-      <p class="mx-li"><span class="mx-ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Un programme et un plan alimentaire personnalisés</p>
-      <p class="mx-li"><span class="mx-ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Un bilan hebdomadaire et des ajustements précis</p>
-      <p class="mx-li"><span class="mx-ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Un résultat garanti, ou remboursé</p></div>
-  </div>
-  <p class="mx-punch">Une salle vous donne un accès. <span>Moi, je vous dois un résultat.</span></p>
+<!-- MÉTHODE CAP -->
+<section class="mx cap-band" id="methode-cap" aria-label="La méthode CAP">
+  <div class="cap" id="capSite"><div class="cap-head"><p class="cap-kicker">La signature MB Coaching</p><p class="cap-title">Méthode <span>CAP</span></p></div><div class="cap-track" aria-roledescription="carrousel" aria-label="Les 3 étapes de la méthode CAP"><article class="cap-card cap-intro" aria-label="Méthode CAP"><div class="cap-letters"><b>C</b><i></i><b>A</b><i></i><b>P</b></div><p class="cap-slogan">Gardez le cap.<br>Transformez votre physique.</p><div class="cap-flow">Cible <span>→</span> Action <span>→</span> Pérennité</div><p class="cap-sub">On définit une cible, on passe à l’action et on construit des résultats qui durent.</p></article><article class="cap-card" aria-label="C — Cible"><span class="n">ÉTAPE 1 / 3</span><div class="cap-big" aria-hidden="true">C</div><p class="cap-name">Cible</p><p class="cap-def">Définir précisément votre point de départ et votre objectif.</p><ul class="cap-list"><li>Bilan physique initial</li><li>Analyse de la composition corporelle et de la condition physique</li><li>Vos objectifs : perte de graisse, ventre plus plat, muscle, condition physique</li><li>Une stratégie personnalisée</li></ul></article><article class="cap-card" aria-label="A — Action"><span class="n">ÉTAPE 2 / 3</span><div class="cap-big" aria-hidden="true">A</div><p class="cap-name">Action</p><p class="cap-def">Mettre en place les actions concrètes pour atteindre votre objectif.</p><ul class="cap-list"><li>Programme d’entraînement personnalisé</li><li>Accompagnement nutritionnel adapté</li><li>Suivi régulier de vos performances et de votre progression</li><li>Ajustements selon vos résultats</li><li>Accompagnement et motivation tout au long du parcours</li></ul></article><article class="cap-card" aria-label="P — Pérennité"><span class="n">ÉTAPE 3 / 3</span><div class="cap-big" aria-hidden="true">P</div><p class="cap-name">Pérennité</p><p class="cap-def">Des résultats durables, que vous gardez.</p><ul class="cap-list"><li>Acquisition de bonnes habitudes</li><li>Éducation nutritionnelle et autonomie</li><li>Apprendre à s’entraîner efficacement</li><li>Stabilisation des résultats</li><li>Un mode de vie actif et durable</li></ul></article></div><div class="cap-dots" role="tablist" aria-label="Étapes"></div><p class="cap-swipe">Faites défiler →</p></div>
+  <p class="cap-punch">Une cible claire, des actions concrètes, des résultats qui durent.</p>
 </section>
 
 <!-- VOUS DOUTEZ ? -->
@@ -2047,5 +2069,28 @@ section.mx .mx-vs{justify-self:center;align-self:center;width:42px;height:42px;b
 </script>
 <!-- ===== FIN MENTIONS / COOKIES ===== -->
 
+
+<script>
+/* Méthode CAP : carrousel (défilement auto jusqu'au premier contact) */
+(function(){
+  document.querySelectorAll('.cap').forEach(function(root){
+    var track = root.querySelector('.cap-track'), dots = root.querySelector('.cap-dots');
+    if (!track || !dots || root.dataset.ready) return; root.dataset.ready = '1';
+    var cards = track.querySelectorAll('.cap-card'), idx = 0, touched = false, raf = null;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var labels = ['CAP', 'Cible', 'Action', 'Pérennité'];
+    cards.forEach(function(c, i){ var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', labels[i] || ('Carte ' + (i + 1))); b.addEventListener('click', function(){ touched = true; go(i); }); dots.appendChild(b); });
+    var ds = dots.querySelectorAll('button');
+    function mark(i){ idx = i; cards.forEach(function(c, k){ c.classList.toggle('on', k === i); }); ds.forEach(function(d, k){ d.classList.toggle('on', k === i); }); }
+    function go(i){ var c = cards[i]; if (!c) return; track.scrollTo({left: c.offsetLeft - (track.clientWidth - c.clientWidth) / 2, behavior: reduce ? 'auto' : 'smooth'}); mark(i); }
+    track.addEventListener('scroll', function(){ if (raf) return; raf = requestAnimationFrame(function(){ raf = null; var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bd = 1e9; cards.forEach(function(c, k){ var d = Math.abs(c.offsetLeft + c.clientWidth / 2 - mid); if (d < bd){ bd = d; best = k; } }); if (best !== idx) mark(best); }); }, {passive: true});
+    ['touchstart', 'mousedown', 'wheel'].forEach(function(ev){ track.addEventListener(ev, function(){ touched = true; }, {passive: true}); });
+    track.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight'){ touched = true; go(Math.min(cards.length - 1, idx + 1)); } if (e.key === 'ArrowLeft'){ touched = true; go(Math.max(0, idx - 1)); } });
+    track.tabIndex = 0;
+    mark(0);
+    if (!reduce) setInterval(function(){ if (touched || document.hidden) return; var r = root.getBoundingClientRect(); if (r.bottom < 0 || r.top > window.innerHeight || r.height === 0) return; go((idx + 1) % cards.length); }, 4200);
+  });
+})();
+</script>
 </body>
 </html>
